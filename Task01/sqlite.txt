@@ -1,0 +1,3 @@
+﻿SQLite version: 3.55.0
+Available output modes:
+available modes: ascii box c column count csv html insert jatom jobject json line list markdown off psql qbox quote split table tabs tcl www batch tty
